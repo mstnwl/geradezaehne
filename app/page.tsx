@@ -1,11 +1,11 @@
 import { Suspense } from "react";
 import { SiteEnd } from "@/components/site-end";
 import { StoryBlocks } from "@/components/story-blocks";
-import { storyMetadata } from "@/lib/seo";
-import { getHomeBlocks } from "@/lib/service-module";
+import { pageMetadata } from "@/lib/seo";
+import { getHomeBlocks, homeIntro } from "@/lib/service-module";
 
 export function generateMetadata() {
-  return storyMetadata("Startseite", "/");
+  return pageMetadata("Kieferorthopädie Mainz", "/", homeIntro);
 }
 
 async function HomeBody() {

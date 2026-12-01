@@ -42,9 +42,9 @@ export function SiteFooter({ footer }: { footer: FooterContent }) {
             className="lg:col-start-1 lg:row-start-1"
           />
           <address className="flex flex-col not-italic text-base leading-normal font-normal lg:col-start-1 lg:row-start-2 lg:text-[18px]">
-            {lines.map((line) => (
+            {lines.map((line, index) => (
               <span key={line} className={line === footer.phone ? "mt-gutter" : undefined}>
-                {line}
+                {index < lines.length - 1 ? `${line}, ` : line}
               </span>
             ))}
           </address>

@@ -183,11 +183,14 @@ export type HomeBlock =
   | { kind: "case-study"; caseStudy: CaseStudyContent }
   | { kind: "faq"; faq: FaqContent };
 
+export const homeIntro =
+  "Als Fachzahnärzte für Kieferorthopädie in Mainz begleiten wir Sie mit Erfahrung, Empathie und neuesten Behandlungsmethoden.";
+
 const fallbackHero: HeroContent = {
   id: "fallback-hero",
   anchor: "",
   headline: "Gerade Zähne. Natürlich schön.",
-  copy: "Als Fachzahnärzte für Kieferorthopädie begleiten wir Sie mit Erfahrung, Empathie und neuesten Behandlungsmethoden – von der ersten Beratung bis zum perfekten Lächeln.",
+  copy: homeIntro,
   buttonLabel: "Termin buchen",
   buttonHref: "#",
   overlay: false,
